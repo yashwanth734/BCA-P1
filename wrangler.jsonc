@@ -1,0 +1,24 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bca-p1",
+  "main": "@tanstack/react-start/server-entry",
+  "compatibility_date": "2026-12-29",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true
+    },
+    "issues": {
+      "enabled": true
+    }
+  }
+}
